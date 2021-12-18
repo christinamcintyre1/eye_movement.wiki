@@ -1,0 +1,1 @@
+Welcome to the eye_movement wiki! This page uses HTML, CSS, and JS to to make a page with a solid background color and used CSS to shape the pair of eyes in the middle of the page. It uses JS to have the eyes move around following where ever the mouse pointer is. I would like to add more eyes so the page comes out slightly creepy, in a funny way.
